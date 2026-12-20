@@ -33,9 +33,9 @@
   // ── WhatsApp conversation demo ──
   const msgs = [
     { text: "Hi, do you build websites for small businesses?", dir: "in", time: "10:14" },
-    { text: "Hi Thandi 👋 Yes — sites, WhatsApp automation, the works. What does your business do?", dir: "out", time: "10:14" },
+    { text: "Hi Thandi 👋 Yes, sites, WhatsApp automation, the works. What does your business do?", dir: "out", time: "10:14" },
     { text: "I run a hair salon in Soweto. Clients always message at odd hours 😅", dir: "in", time: "10:15" },
-    { text: "That's exactly what I fix. A booking system that handles enquiries automatically — 24/7, no missed clients.", dir: "out", time: "10:15" },
+    { text: "That's exactly what I fix. A booking system that handles enquiries automatically, 24/7, no missed clients.", dir: "out", time: "10:15" },
     { text: "How much does something like that cost?", dir: "in", time: "10:16" },
     { text: "From R3 999, live in 2 weeks. Want to see an example? 👇", dir: "out", time: "10:16" },
   ];
